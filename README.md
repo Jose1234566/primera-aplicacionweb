@@ -9,16 +9,16 @@ Mi primera aplicación web hecha con Python y Django.
 - Git y GitHub
 - Visual Studio Code
 
-## Cómo ejecutarlo en tu equipo
+## Cómo ejecutarlo 
 
-1. Clona el repositorio:
+1. Clonar el repositorio:
 
 ```
 git clone https://github.com/Jose1234566/primera-aplicacionweb.git
 cd primera-aplicacionweb
 ```
 
-2. Crea y activa el entorno virtual (Windows PowerShell):
+2. Crear y activa el entorno virtual :
 
 ```
 python -m venv .venv
@@ -37,7 +37,7 @@ python -m pip install django
 python manage.py runserver
 ```
 
-5. Abre `http://127.0.0.1:8000/` en el navegador.
+5. Abrir `http://127.0.0.1:8000/` en el navegador.
 
 ## Estructura
 
