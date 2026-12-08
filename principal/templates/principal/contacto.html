@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mi primera aplicación web</title>
+    <link rel="stylesheet" href="{% static 'principal/css/estilos.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <a href="{% url 'inicio' %}">Inicio</a>
+        <a href="{% url 'acerca' %}">Acerca de</a>
+        <a href="{% url 'contacto' %}">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+        <h1>Contacto</h1>
+        <p>¿Quieres saber más sobre este proyecto? Contactame.</p>
+        <p>Correo: medrajose25@gmail.com</p>
+    </div>
+</body>
+</html>
